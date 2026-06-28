@@ -1,0 +1,21 @@
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/json-2.9.1/ext/json/ext/parser
+/Users/guest1/.rvm/rubies/ruby-3.1.1/bin/ruby -I /Users/guest1/.rvm/rubies/ruby-3.1.1/lib/ruby/3.1.0 -r ./siteconf20250721-39526-jgr6j7.rb extconf.rb
+checking for rb_enc_interned_str() in ruby.h... yes
+checking for rb_hash_new_capa() in ruby.h... no
+checking for rb_hash_bulk_insert() in ruby.h... yes
+checking for rb_category_warn() in ruby.h... yes
+checking for strnlen() in string.h... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/json-2.9.1/ext/json/ext/parser
+make DESTDIR\= clean
+
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/json-2.9.1/ext/json/ext/parser
+make DESTDIR\=
+compiling parser.c
+linking shared-object json/ext/parser.bundle
+
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/json-2.9.1/ext/json/ext/parser
+make DESTDIR\= install
+/opt/homebrew/opt/coreutils/bin/ginstall -c -m 0755 parser.bundle ./.gem.20250721-39526-nnvntn/json/ext

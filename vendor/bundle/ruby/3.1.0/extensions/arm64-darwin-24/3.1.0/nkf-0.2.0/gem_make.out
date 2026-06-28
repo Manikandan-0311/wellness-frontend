@@ -1,0 +1,15 @@
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/nkf-0.2.0/ext/nkf
+/Users/guest1/.rvm/rubies/ruby-3.1.1/bin/ruby -I /Users/guest1/.rvm/rubies/ruby-3.1.1/lib/ruby/3.1.0 -r ./siteconf20250721-39526-mmlgjb.rb extconf.rb
+creating Makefile
+
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= clean
+
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\=
+compiling nkf.c
+linking shared-object nkf.bundle
+
+current directory: /Users/guest1/Desktop/BeamReact/BEAM_MOBILE_APP_RN/vendor/bundle/ruby/3.1.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= install
+/opt/homebrew/opt/coreutils/bin/ginstall -c -m 0755 nkf.bundle ./.gem.20250721-39526-2ho9y

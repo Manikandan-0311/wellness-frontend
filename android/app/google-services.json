@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "680620381822",
+    "project_id": "beam-54b4a",
+    "storage_bucket": "beam-54b4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680620381822:android:e4a816d6503e1ede842a2f",
+        "android_client_info": {
+          "package_name": "com.beam_mobile_app_rn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGqAWRFyinwLjGCda9woHHWPrv-T5z_qY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

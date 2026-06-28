@@ -1,0 +1,6 @@
+framework module Pods_BEAM_MOBILE_APP_RN {
+  umbrella header "Pods-BEAM_MOBILE_APP_RN-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,107 @@
+import { black, deepOrange100, white, yellow100 } from "react-native-paper/lib/typescript/styles/themes/v2/colors";
+
+export const darkTheme = {
+  primary: '#35ead7',
+  primaryText: '#FFFFFF',
+  background: '#1E1E1E',
+  statusBar: '#35ead7',
+  headingText1: '#ffe561',
+  headingText2: '#b29cda',
+  textInputLabel: '#a8b9bf',
+  textInputActiveUnderline: '#ffe561',
+  textInputIconColor: 'white',
+  textInputTextColor: 'white',
+  buttonDisabled: 'rgba(255, 229, 97, 0.5)',
+  buttonEnabled: '#ffe561',
+  buttonBorderDisabled: 'rgba(255, 255, 255, 0.5)',
+  buttonBorderEnabled: 'white',
+  buttonActiveStyle: '#feebb3',
+  mobileInputSelection: '#ffe561',
+  mobileInputBorderBottomFocused: '#ffe561',
+  mobileInputBorderBottomNotFocused: '#d9d9d920',
+  validPassword: 'lightgreen',
+  langCardBg: 'gray',
+  radio: '#35ead7',
+  appBarLeftIcon: 'black',
+  appBarRightIcon: 'black',
+  appBarText: 'black',
+  homescreenBackground: '#000000',
+  yellow: 'yellow',
+  aqua: 'aqua',
+  pink: 'pink',
+  orange: 'orange',
+  purple: 'purple',
+  blue: 'blue',
+  deepOrange: '#FF5722',
+  red: 'red',
+  white: '#FFFFFF',
+  black: '#000000'
+};
+
+export const lightTheme = {
+  primary: '#00807f',
+  primaryText: '#000000',
+  background: '#f3f3f3',
+  statusBar: '#00807f',
+  headingText1: 'orange',
+  headingText2: 'black',
+  textInputLabel: 'gray',
+  textInputActiveUnderline: 'purple',
+  textInputIconColor: 'black',
+  textInputTextColor: 'black',
+  buttonDisabled: 'rgba(255, 229, 97, 0.5)',
+  buttonEnabled: '#ffe561',
+  buttonBorderDisabled: 'rgba(0, 0, 0, 0.5)',
+  buttonBorderEnabled: 'black',
+  buttonActiveStyle: '#feebb3',
+  mobileInputSelection: 'purple',
+  mobileInputBorderBottomFocused: 'purple',
+  mobileInputBorderBottomNotFocused: 'gray',
+  validPassword: 'green',
+  langCardBg: '#f3f3f3',
+  radio: '#00807f',
+  appBarLeftIcon: 'white',
+  appBarRightIcon: 'white',
+  appBarText: 'white',
+  homescreenBackground: '#afeeee',
+  yellow: 'yellow',
+  aqua: 'aqua',
+  pink: 'pink',
+  orange: 'orange',
+  purple: 'purple',
+  blue: 'blue',
+  deepOrange: '#FF5722',
+  red: 'red',
+  white: '#FFFFFF',
+  black: '#000000'
+};
+
+export const sharedTheme = {
+  buttonTextDisabled: 'rgba(0, 0, 0, 0.5)',
+  buttonTextEnabled: 'black',
+  error: 'red',
+  tertiary: '#feebb3',
+  radioBg: 'white',
+  green: 'green',
+  yellow: 'yellow',
+  aqua: 'aqua',
+  pink: 'pink',
+  orange: 'orange',
+  purple: 'purple',
+  blue: 'blue',
+  deepOrange: '#FF5722',
+  red: 'red',
+  white: '#FFFFFF',
+  black: '#000000',
+  buttonDisabled: 'gray',
+  buttonDisabledDarker: 'black',
+  buttonDisabledText: '#c1c5c5',
+  gold:'gold'
+};
+
+// light yellow - feebb3
+// dark yellow - ffe561
+// light green - 35ead7
+// dark green - 00807f
+// purple - b29cda
+// gray - a8b9bf

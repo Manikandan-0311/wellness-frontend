@@ -1,0 +1,6 @@
+framework module react_native_geocoder_reborn {
+  umbrella header "react-native-geocoder-reborn-umbrella.h"
+
+  export *
+  module * { export * }
+}

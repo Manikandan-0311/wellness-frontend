@@ -1,0 +1,27 @@
+buildscript {
+    ext {
+        buildToolsVersion = "35.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 35
+        targetSdkVersion = 34
+        ndkVersion = "26.1.10909125"
+        // COMMENTED THE CURRENT VERSION AND UPGRADED TO 2.0.21 AND STRIPE LIBRARY VERSION TO 0.47.1
+        // AS THE CURRENT VERSION(1.9.24) DOES NOT SUPPORTS STRIPE
+        // kotlinVersion = "1.9.24"
+        kotlinVersion = "2.0.21"
+        agp_version = '8.7.1'
+        agp_version1 = '8.7.1'
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath 'com.google.gms:google-services:4.4.2'
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
